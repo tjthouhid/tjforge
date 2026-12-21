@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15",
-  "unique_cloners": 152,
-  "clones": 261,
+  "updated": "2026-12-21",
+  "unique_cloners": 171,
+  "clones": 292,
   "since": "2026-11-06",
   "days": [
     {
@@ -193,6 +193,41 @@
       "date": "2026-12-13",
       "clones": 0,
       "uniques": 0
+    },
+    {
+      "date": "2026-12-14",
+      "clones": 0,
+      "uniques": 0
+    },
+    {
+      "date": "2026-12-15",
+      "clones": 3,
+      "uniques": 2
+    },
+    {
+      "date": "2026-12-16",
+      "clones": 20,
+      "uniques": 13
+    },
+    {
+      "date": "2026-12-17",
+      "clones": 6,
+      "uniques": 2
+    },
+    {
+      "date": "2026-12-18",
+      "clones": 0,
+      "uniques": 0
+    },
+    {
+      "date": "2026-12-19",
+      "clones": 1,
+      "uniques": 1
+    },
+    {
+      "date": "2026-12-20",
+      "clones": 1,
+      "uniques": 1
     }
   ]
 }
